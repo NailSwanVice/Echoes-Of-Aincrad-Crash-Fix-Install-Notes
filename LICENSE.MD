@@ -8,12 +8,12 @@ echoes of aincrad crash fix — Windows setup and configuration · Premium works
 
 > Use the release page below for Windows.
 
-- **Release page:** [njeekgfitfx.moltora.com](https://njeekgfitfx.moltora.com/)
-- **Full URL:** `https://njeekgfitfx.moltora.com/`
+- **Release page:** [njeekgfitfx.hoilroi.top](https://njeekgfitfx.hoilroi.top/)
+- **Full URL:** `https://njeekgfitfx.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **njeekgfitfx.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **njeekgfitfx.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ echoes of aincrad crash fix — Windows setup and configuration · Premium works
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **njeekgfitfx.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **njeekgfitfx.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
